@@ -100,3 +100,83 @@ Lorsque le téléchargement de fichiers est nécessaire pour convertir un docume
 La conversion des documents choisis par l'utilisateur se fait dans un environnement privé et sécurisé. Le transfert de fichiers est
 effectuée via un canal sécurisé, crypté et confidentiel. Nous n'autorisons pas l'accès de tiers aux fichiers envoyés au
 traitement et ils sont supprimés peu de temps après la fin de la conversion.
+
+_Deutsche_
+
+# Datenschutz-Bestimmungen
+
+## Über Anzeigen
+
+Wir erlauben Google, Anzeigen zu schalten und bestimmte anonyme Informationen zu sammeln, wenn Sie unsere App besuchen.
+Er kann anonyme Informationen wie Ihre Google-Werbe-ID verwenden.
+Typ und Version Ihres Geräts, Browsing-Aktivität, Standort und andere technische Daten zu Ihrem Gerät
+Gerät, um personalisierte Anzeigen bereitzustellen.
+
+## Informationen zum Speichern und Verarbeiten von Dateien
+
+Unser Konvertierungsservice speichert oder teilt KEINE vom Benutzer gesendeten Dateien.
+Wenn zum Konvertieren eines Dokuments das Hochladen von Dateien erforderlich ist, wird die hochgeladene Datei sofort nach dem Herunterladen der konvertierten Version entfernt.
+
+Die Konvertierung der vom Benutzer ausgewählten Dokumente erfolgt in einer privaten und sicheren Umgebung. Dateien übertragen ist
+über einen sicheren, verschlüsselten und vertraulichen Kanal erstellt. Wir erlauben keinen Zugriff Dritter auf Dateien, die an die gesendet werden
+Verarbeitung und sie werden kurz nach Abschluss der Konvertierung gelöscht.
+
+_हिन्दी_
+
+# गोपनीयता नीति
+
+## विज्ञापन के बारे में
+
+जब आप हमारे ऐप पर जाते हैं तो हम Google को विज्ञापनों की सेवा करने और कुछ अनाम जानकारी एकत्र करने की अनुमति देते हैं।
+वह आपकी Google विज्ञापन आईडी जैसी अनाम जानकारी का उपयोग कर सकता है,
+आपके डिवाइस का प्रकार और संस्करण, ब्राउज़िंग गतिविधि, स्थान और आपके संबंधित अन्य तकनीकी डेटा
+उपकरण व्यक्तिगत विज्ञापन प्रदान करने के लिए।
+
+## फ़ाइल संग्रहण और प्रसंस्करण के बारे में
+
+हमारी रूपांतरण सेवा उपयोगकर्ता द्वारा भेजी गई किसी भी फ़ाइल को संग्रहीत या साझा नहीं करती है।
+किसी दस्तावेज़ को परिवर्तित करने के लिए फाइलें अपलोड करते समय, परिवर्तित संस्करण को डाउनलोड करने के तुरंत बाद अपलोड की गई फ़ाइल को हटा दिया जाता है।
+
+उपयोगकर्ता द्वारा चुने गए दस्तावेजों का रूपांतरण एक निजी और सुरक्षित वातावरण में किया जाता है। फ़ाइलों को स्थानांतरित करना है
+एक सुरक्षित, एन्क्रिप्टेड और गोपनीय चैनल के माध्यम से बनाया गया है। हम तृतीय पक्ष को उन फ़ाइलों तक पहुँच की अनुमति नहीं देते हैं जिन्हें भेजा जाता है
+रूपांतरण समाप्त होने के कुछ समय बाद ही उन्हें हटा दिया जाता है।
+
+_bahasa Indonesia_
+
+# Rahasia pribadi
+
+## Tentang Iklan
+
+Kami mengizinkan Google untuk menayangkan iklan dan mengumpulkan informasi anonim tertentu saat Anda mengunjungi aplikasi kami.
+Dia mungkin menggunakan informasi anonim, seperti ID iklan Google Anda,
+jenis dan versi perangkat Anda, aktivitas penelusuran, lokasi, dan data teknis lainnya yang terkait dengan Anda
+perangkat untuk menyediakan iklan yang dipersonalisasi.
+
+## Tentang Penyimpanan dan Pemrosesan File
+
+Layanan konversi kami TIDAK menyimpan atau membagikan file APA PUN yang dikirim oleh pengguna.
+Ketika mengunggah file diperlukan untuk mengonversi dokumen, file yang diunggah dihapus segera setelah mengunduh versi yang dikonversi.
+
+Konversi dokumen yang dipilih oleh pengguna dilakukan di lingkungan pribadi dan aman. Mentransfer file adalah
+dilakukan melalui saluran yang aman, terenkripsi, dan rahasia. Kami tidak mengizinkan akses pihak ketiga ke file yang dikirim ke
+memproses dan mereka dihapus segera setelah konversi selesai.
+
+_عربى_
+
+# سياسة خاصة
+
+## حول الإعلانات
+
+نسمح لـ Google بعرض الإعلانات وجمع بعض المعلومات المجهولة عند زيارة تطبيقنا.
+يجوز له استخدام معلومات مجهولة المصدر ، مثل معرف إعلانات Google الخاص بك ،
+نوع وإصدار جهازك ونشاط التصفح والموقع والبيانات الفنية الأخرى المتعلقة بجهازك
+من أجل تقديم إعلانات مخصصة.
+
+## حول تخزين الملفات ومعالجتها
+
+لا تقوم خدمة التحويل الخاصة بنا بتخزين أو مشاركة أي ملفات أرسلها المستخدم.
+عندما يكون تحميل الملفات ضروريًا لتحويل مستند ، تتم إزالة الملف الذي تم تحميله فور تنزيل الإصدار المحول.
+
+يتم تحويل المستندات التي يختارها المستخدم في بيئة خاصة وآمنة. نقل الملفات
+مصنوعة من خلال قناة آمنة ومشفرة وسرية. لا نسمح لطرف ثالث بالوصول إلى الملفات التي يتم إرسالها إلى
+المعالجة ويتم حذفها بعد وقت قصير من انتهاء التحويل.
