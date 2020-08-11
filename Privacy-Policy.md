@@ -1,15 +1,15 @@
-English
+_English_
 
-Privacy Policy
+# Privacy Policy
 
-About Ads
+## About Ads
 
 We allow Google to serve ads and collect certain anonymous information when you visit our app.
 He may use anonymous information, such as your Google advertising ID,
 the type and version of your device, browsing activity, location and other technical data related to your
 device in order to provide personalized ads.
 
-About File Storage and Processing
+## About File Storage and Processing
 
 Our conversion service does NOT store or share ANY files sent by the user.
 When uploading files is necessary to convert a document, the uploaded file is removed immediately after downloading the converted version.
@@ -21,18 +21,18 @@ processing and they are deleted shortly after the conversion is finished.
 
 ***
 
-Português
+_Português_
 
-Política de Privacidade
+# Política de Privacidade
 
-Sobre os Anúncios
+## Sobre os Anúncios
 
 Permitimos que o Google veicule anúncios e coletem certas informações anônimas quando você visita nosso aplicativo. 
 Ele pode usar informações anônimas, como o seu ID de publicidade do Google, 
 o tipo e a versão do seu dispositivo, a atividade de navegação, a localização e outros dados técnicos relacionados ao seu 
 dispositivo, a fim de fornecer anúncios personalizados.
 
-Sobre o Armazenamento e Processamento de Arquivos
+## Sobre o Armazenamento e Processamento de Arquivos
 
 Nosso serviço de conversão NÃO armazena ou compartilha NENHUM arquivo enviado pelo usuário. 
 Quando o upload de arquivos é necessário para a conversão de algum documento, o arquivo carregado é removido logo após o download da versão convertida.
